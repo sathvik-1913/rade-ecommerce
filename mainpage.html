@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RaDe</title>
+    <link rel="stylesheet" href="rademainstyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Sound Toggle Button -->
+    <div class="sound-toggle">
+        <button class="sound-btn" id="soundToggle">
+            <i class="fas fa-volume-up"></i>
+            <span class="sound-text">Sound On</span>
+        </button>
+    </div>
+
+    <!-- Main Navbar -->
+    <div class="navbar">
+        <!-- Animated background elements -->
+        <div class="nav-bg-particle particle-1"></div>
+        <div class="nav-bg-particle particle-2"></div>
+        <div class="nav-bg-particle particle-3"></div>
+        <div class="nav-bg-particle particle-4"></div>
+
+        <!-- Square Logo Button -->
+        <div class="logo-container">
+            <div class="logo-button">
+                <img src="radewithout.png" alt="RaDe Logo" class="logo-image">
+                <div class="logo-glow"></div>
+                <div class="logo-ripple"></div>
+                <div class="logo-sparkle sparkle-1"></div>
+                <div class="logo-sparkle sparkle-2"></div>
+                <div class="logo-sparkle sparkle-3"></div>
+            </div>
+            <div class="logo-text">
+                <span class="brand-text">RaDe</span>
+                <span class="brand-dot">.</span>
+            </div>
+        </div>
+
+        <!-- Navigation Items -->
+        <div class="nav-items">
+            <div class="nav-item home active">
+                <i class="fas fa-home"></i>
+                <span class="nav-text">Home</span>
+                <div class="nav-hover-effect"></div>
+                <div class="nav-active-indicator"></div>
+            </div>
+
+            <div class="nav-item orders">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="nav-text">Orders</span>
+                <div class="nav-hover-effect"></div>
+                <div class="nav-active-indicator"></div>
+            </div>
+
+            <div class="nav-item aboutus">
+                <i class="fas fa-info-circle"></i>
+                <span class="nav-text">About Us</span>
+                <div class="nav-hover-effect"></div>
+                <div class="nav-active-indicator"></div>
+            </div>
+
+            <div class="nav-item reachus">
+                <i class="fas fa-phone-alt"></i>
+                <span class="nav-text">Reach Us</span>
+                <div class="nav-hover-effect"></div>
+                <div class="nav-active-indicator"></div>
+            </div>
+
+            <div class="nav-item rateus">
+                <i class="fas fa-star"></i>
+                <span class="nav-text">Rate Us</span>
+                <div class="nav-hover-effect"></div>
+                <div class="nav-active-indicator"></div>
+            </div>
+        </div>
+
+        <!-- Search Section -->
+        <div class="search-container">
+            <div class="search-wrapper">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" placeholder="Search products...">
+                <div class="search-suggestions">
+                    <div class="suggestion-item">Laptop</div>
+                    <div class="suggestion-item">Smartphone</div>
+                    <div class="suggestion-item">Headphones</div>
+                    <div class="suggestion-item">Camera</div>
+                    <div class="suggestion-item">Smartwatch</div>
+                    <div class="suggestion-item">Tablet</div>
+                    <div class="suggestion-item">Gaming Console</div>
+                    <div class="suggestion-item">Monitor</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Account and AI Tooltip Section -->
+        <div class="tooltip-section">
+            <!-- AI Tooltip Container -->
+            <div class="tooltip-container ai-tooltip-container">
+                <div class="ai-button-container">
+                    <button class="ai-button">
+                        <div class="ai-glow-effect"></div>
+                        <div class="ai-orbital-ring"></div>
+                        <img src="ai-logo.png" alt="Sat AI Logo" class="ai-logo">
+                        <span class="ai-text">Ask Sat AI</span>
+                        <div class="ai-ripple"></div>
+                        <div class="ai-sparkle sparkle-1"></div>
+                        <div class="ai-sparkle sparkle-2"></div>
+                        <div class="ai-sparkle sparkle-3"></div>
+                    </button>
+                    <div class="ai-hover-tooltip">
+                        <div class="tooltip-header">
+                            <i class="fas fa-robot"></i>
+                            <h4>Sat AI Assistant</h4>
+                        </div>
+                        <p>I can help you with product selection, recommendations, and answering questions about items.
+                        </p>
+                        <div class="tooltip-actions">
+                            <button class="tooltip-btn try-ai">Try Now</button>
+                            <button class="tooltip-btn learn-more">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Account Tooltip Container -->
+            <div class="tooltip-container account-tooltip-container">
+                <div class="account-section">
+                    <!-- Separate Notification Bell -->
+                    <div class="notification-container">
+                        <div class="notification-bell">
+                            <i class="fas fa-bell bell-icon"></i>
+                            <div class="bell-notification-badge">
+                                <span class="bell-count">7</span>
+                            </div>
+                            <div class="bell-ripple"></div>
+                        </div>
+                        <div class="notification-dropdown">
+                            <div class="notif-header">
+                                <h4>Notifications</h4>
+                                <button class="mark-all-read">Mark all as read</button>
+                            </div>
+                            <div class="notif-list">
+                                <div class="notif-item unread">
+                                    <div class="notif-icon">
+                                        <i class="fas fa-shipping-fast"></i>
+                                    </div>
+                                    <div class="notif-content">
+                                        <p class="notif-title">Order Shipped</p>
+                                        <p class="notif-desc">Your order #12345 has been shipped</p>
+                                        <span class="notif-time">10 min ago</span>
+                                    </div>
+                                </div>
+                                <div class="notif-item unread">
+                                    <div class="notif-icon">
+                                        <i class="fas fa-gift"></i>
+                                    </div>
+                                    <div class="notif-content">
+                                        <p class="notif-title">Special Offer</p>
+                                        <p class="notif-desc">30% discount on electronics</p>
+                                        <span class="notif-time">1 hour ago</span>
+                                    </div>
+                                </div>
+                                <div class="notif-item">
+                                    <div class="notif-icon">
+                                        <i class="fas fa-user-plus"></i>
+                                    </div>
+                                    <div class="notif-content">
+                                        <p class="notif-title">New Follower</p>
+                                        <p class="notif-desc">Sarah started following you</p>
+                                        <span class="notif-time">2 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="notif-item">
+                                    <div class="notif-icon">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="notif-content">
+                                        <p class="notif-title">Review Reminder</p>
+                                        <p class="notif-desc">Rate your recent purchase</p>
+                                        <span class="notif-time">1 day ago</span>
+                                    </div>
+                                </div>
+                                <div class="notif-item">
+                                    <div class="notif-icon">
+                                        <i class="fas fa-bolt"></i>
+                                    </div>
+                                    <div class="notif-content">
+                                        <p class="notif-title">Flash Sale</p>
+                                        <p class="notif-desc">50% off on selected items - Ends in 2 hours!</p>
+                                        <span class="notif-time">3 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="notif-item">
+                                    <div class="notif-icon">
+                                        <i class="fas fa-comment-alt"></i>
+                                    </div>
+                                    <div class="notif-content">
+                                        <p class="notif-title">New Message</p>
+                                        <p class="notif-desc">Customer support replied to your query</p>
+                                        <span class="notif-time">5 hours ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notif-footer">
+                                <a href="#" class="view-all">View all notifications</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Account Button with Hover Tooltip -->
+                    <div class="account-container">
+                        <div class="account-button">
+                            <i class="fas fa-user-circle account-icon"></i>
+                            <div class="account-notification-badge">
+                                <span class="notification-count">3</span>
+                            </div>
+                            <div class="account-ripple"></div>
+                        </div>
+                        <!-- Account Hover Tooltip -->
+                        <div class="account-hover-tooltip">
+                            <div class="tooltip-header">
+                                <i class="fas fa-user-cog"></i>
+                                <h4>Account Features</h4>
+                            </div>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-user-check"></i> Profile Management</li>
+                                <li><i class="fas fa-shopping-bag"></i> Order History</li>
+                                <li><i class="fas fa-heart"></i> Wishlist (12 items)</li>
+                                <li><i class="fas fa-cog"></i> Account Settings</li>
+                                <li><i class="fas fa-shield-alt"></i> Security & Privacy</li>
+                                <li><i class="fas fa-wallet"></i> Payment Methods</li>
+                            </ul>
+                            <div class="tooltip-actions">
+                                <button class="tooltip-btn view-profile">View Profile</button>
+                                <button class="tooltip-btn settings">Settings</button>
+                            </div>
+                        </div>
+                        <!-- Account Dropdown (on click) -->
+                        <div class="account-dropdown">
+                            <div class="dropdown-header">
+                                <img src="radewithout.png" alt="User Avatar" class="dropdown-avatar">
+                                <div class="dropdown-user-info">
+                                    <h4 class="username">John Doe</h4>
+                                    <p class="user-email">john@example.com</p>
+                                </div>
+                            </div>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-item">
+                                <i class="fas fa-user"></i>
+                                <span>My Profile</span>
+                            </div>
+                            <div class="dropdown-item">
+                                <i class="fas fa-shopping-bag"></i>
+                                <span>My Orders</span>
+                                <span class="order-count">5</span>
+                            </div>
+                            <div class="dropdown-item">
+                                <i class="fas fa-heart"></i>
+                                <span>Wishlist</span>
+                                <span class="wishlist-count">12</span>
+                            </div>
+                            <div class="dropdown-item">
+                                <i class="fas fa-cog"></i>
+                                <span>Settings</span>
+                            </div>
+                            <div class="dropdown-item">
+                                <i class="fas fa-wallet"></i>
+                                <span>Payment Methods</span>
+                            </div>
+                            <div class="dropdown-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Security</span>
+                            </div>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-item logout">
+                                <i class="fas fa-sign-out-alt"></i>
+                                <span>Logout</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <div class="mobile-toggle">
+            <div class="toggle-line"></div>
+            <div class="toggle-line"></div>
+            <div class="toggle-line"></div>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to <span class="hero-brand">RaDe</span></h1>
+                <p class="hero-subtitle">Discover the future of online shopping with AI-powered recommendations</p>
+                <div class="hero-buttons">
+                    <button class="hero-btn primary">
+                        <i class="fas fa-rocket"></i>
+                        <span>Start Shopping</span>
+                    </button>
+                    <button class="hero-btn secondary">
+                        <i class="fas fa-play-circle"></i>
+                        <span>Watch Demo</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-orbital-ring"></div>
+                <div class="hero-glow"></div>
+                <img src="radewithout.png" alt="RaDe Platform" class="hero-main-image">
+                <div class="hero-sparkle sparkle-1"></div>
+                <div class="hero-sparkle sparkle-2"></div>
+                <div class="hero-sparkle sparkle-3"></div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <h2 class="section-title">Why Choose RaDe?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered</h3>
+                    <p>Intelligent recommendations and personalized shopping experiences powered by Sat AI.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Ultra-fast delivery with real-time tracking and instant order processing.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure Shopping</h3>
+                    <p>Bank-level security with end-to-end encryption and fraud protection.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support with instant chat and call options.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Products Section -->
+        <section class="products-section">
+            <h2 class="section-title">Trending Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/8a2be2/ffffff?text=Laptop" alt="Laptop">
+                        <div class="product-badge">New</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Quantum Pro Laptop</h3>
+                        <p class="product-desc">Ultra-slim gaming laptop with RTX 4090</p>
+                        <div class="product-price">
+                            <span class="current-price">$2,499</span>
+                            <span class="original-price">$2,999</span>
+                        </div>
+                        <button class="product-btn">
+                            <i class="fas fa-cart-plus"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/00d4ff/ffffff?text=Smartphone" alt="Smartphone">
+                        <div class="product-badge">-20%</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Nebula X Pro</h3>
+                        <p class="product-desc">5G smartphone with 200MP camera</p>
+                        <div class="product-price">
+                            <span class="current-price">$899</span>
+                            <span class="original-price">$1,099</span>
+                        </div>
+                        <button class="product-btn">
+                            <i class="fas fa-cart-plus"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/ff6b9d/ffffff?text=Headphones" alt="Headphones">
+                        <div class="product-badge">Bestseller</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>AudioSphere Pro</h3>
+                        <p class="product-desc">Noise-cancelling wireless headphones</p>
+                        <div class="product-price">
+                            <span class="current-price">$299</span>
+                            <span class="original-price">$399</span>
+                        </div>
+                        <button class="product-btn">
+                            <i class="fas fa-cart-plus"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/00ff9d/ffffff?text=Smartwatch" alt="Smartwatch">
+                        <div class="product-badge">New</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Pulse Fit Pro</h3>
+                        <p class="product-desc">Advanced health monitoring smartwatch</p>
+                        <div class="product-price">
+                            <span class="current-price">$349</span>
+                            <span class="original-price">$429</span>
+                        </div>
+                        <button class="product-btn">
+                            <i class="fas fa-cart-plus"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Assistant Preview -->
+        <section class="ai-preview-section">
+            <div class="ai-preview-content">
+                <h2>Meet Sat AI</h2>
+                <p class="ai-description">Your personal shopping assistant powered by artificial intelligence. Get
+                    personalized recommendations, compare products, and make informed decisions.</p>
+                <div class="ai-demo">
+                    <div class="ai-message ai-user">
+                        <div class="ai-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="ai-text">Recommend a good gaming laptop under $2000</div>
+                    </div>
+                    <div class="ai-message ai-bot">
+                        <div class="ai-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="ai-text">Based on your preferences, I recommend the Quantum Pro Laptop with RTX
+                            4070. It has excellent performance for gaming and fits your budget at $1899.</div>
+                    </div>
+                </div>
+                <button class="ai-chat-btn">
+                    <i class="fas fa-comment-dots"></i>
+                    Start Chat with Sat AI
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="radewithout.png" alt="RaDe Logo" class="footer-logo-img">
+                        <span class="footer-brand">RaDe</span>
+                    </div>
+                    <p class="footer-description">Redefining online shopping with AI-powered experiences and
+                        cutting-edge technology.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Deals</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 RaDe. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of
+                        Use</a></p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Floating Particles Background -->
+    <div class="background-particles">
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+    </div>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget">
+        <button class="chat-toggle">
+            <i class="fas fa-comment-dots"></i>
+            <span class="chat-badge">3</span>
+        </button>
+        <div class="chat-window">
+            <div class="chat-header">
+                <h4>Sat AI Assistant</h4>
+                <button class="chat-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages">
+                <div class="message bot">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! I'm Sat AI. How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button class="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="rademainjs.js"></script>
+</body>
+
+</html>
